@@ -101,8 +101,9 @@ logo2.src = "Images/Logo2.png"
 <div align="center">
 
 <div>
-	<a href="" onMouseOver="document.PrintButton.src=PrintButton2.src;"
-	onMouseOut="document.PrintButton.src=PrintButton1.src;">
+	<a href="#" onclick="window.print(); return false;"
+onMouseOver="document.PrintButton.src=PrintButton2.src;"
+onMouseOut="document.PrintButton.src=PrintButton1.src;">
 
 	<img src="Images/Print1.jpg" width="250" height="50"
 	name="PrintButton" alt="PrintButton" style="border:none;"/>
@@ -137,7 +138,7 @@ logo2.src = "Images/Logo2.png"
 
 	<div id="image">
 
-		<img id="theImage" src="Images/fullsize/Image1Lg.jpg" alt="Bird and Dog" />
+		<img id="theImage" src="Images/fullsize/Image1Lg.jpg" alt="Bird and Dog" /><a href="#" onclick="window.print(); return false;"
 		<h3 id="bottomText">Bird and Dog</h3>
 	</div>
 
