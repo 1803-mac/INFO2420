@@ -1,0 +1,17 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 234" width="288" height="234">
+	<style>
+		tspan { white-space:pre } 
+		.s0 { fill: #ffffff } 
+	</style>
+	<g id="Layer 1">
+		<g id="&lt;Group&gt;">
+			<g id="&lt;Group&gt;">
+				<path id="&lt;Path&gt;" class="s0" d="m234 162h54v28.8l-144 43.2-144-43.2v-28.8h54l54-54 36 28.28 18 7.72 18-18z"/>
+			</g>
+			<path id="&lt;Path&gt;" class="s0" d="m288 144h-9.66c0-74.07-60.27-134.34-134.34-134.34-74.07 0-134.34 60.27-134.34 134.34h-9.66c0-79.4 64.6-144 144-144 79.4 0 144 64.6 144 144z"/>
+			<path id="&lt;Path&gt;" class="s0" d="m126 72c0-9.94 8.06-18 18-18 9.94 0 18 8.06 18 18 0 9.94-8.06 18-18 18-9.94 0-18-8.06-18-18z"/>
+		</g>
+	</g>
+	<text id="Text layer 9" transform="translate(-214,-39)">
+	</text>
+</svg>
