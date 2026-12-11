@@ -1,0 +1,26 @@
+body {
+    background: white;
+    color: black;
+    font-family: Georgia, serif;
+}
+
+header, section, #container {
+    width: 100%;
+}
+
+nav, footer {
+    display: none;
+}
+
+article {
+    width: 95%;
+    float: none;
+}
+
+aside {
+    float: none;
+}
+
+img {
+    max-width: 100%;
+}

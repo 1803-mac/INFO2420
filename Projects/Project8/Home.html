@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rent A Pet - Home</title>
+    <link rel="stylesheet" href="mystyles.css">
+    <script src="myscripts.js"></script>
+</head>
+
+<body onload="preloadImages()">
+
+<header>
+
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="Tributes.html">Tributes</a>
+        <a href="Home.html">Survey</a>
+        <a href="Home.html">Favorites</a>
+    </nav>
+
+    <img class="logo" src="Images/Logo.png"
+    alt="Rent A Pet Logo"
+    onmouseover="this.src='Images/Logo2.png'"
+    onmouseout="this.src='Images/Logo.png'">
+
+    <img class="banner" src="Images/Banner.png"
+    alt="Rent A Pet Banner">
+
+</header>
+
+<section>
+<article>
+
+    <h1>Welcome to Rent A Pet!</h1>
+
+    <p>If you love to interact with pets like we do,
+    you should enjoy looking around this site.
+    Take a look at our Pet Profiles and take the
+    opportunity to complete our survey.</p>
+
+    <h2>Meet Our Pets</h2>
+
+    <div class="gallery">
+
+        <div class="thumbnails">
+
+            <img src="Images/thumbnails/Image1Sm.jpg"
+            alt="Pet 1"
+            onclick="document.getElementById('largeImage').src='Images/fullsize/Image1Lg.jpg'">
+
+            <img src="Images/thumbnails/Image2Sm.jpg"
+            alt="Pet 2"
+            onclick="document.getElementById('largeImage').src='Images/fullsize/Image2Lg.jpg'">
+
+            <img src="Images/thumbnails/Image3Sm.jpg"
+            alt="Pet 3"
+            onclick="document.getElementById('largeImage').src='Images/fullsize/Image3Lg.jpg'">
+
+            <img src="Images/thumbnails/Image4Sm.jpg"
+            alt="Pet 4"
+            onclick="document.getElementById('largeImage').src='Images/fullsize/Image4Lg.jpg'">
+
+        </div>
+
+        <img id="largeImage"
+        src="Images/fullsize/Image1Lg.jpg"
+        alt="Selected pet">
+
+    </div>
+
+    <h2>Customer Tribute</h2>
+<img class="tribute"
+src="Images/Images/Horse2.jpg"
+alt="Woman with a horse">
+
+<p>As a young girl, I developed a love of horses.
+Thanks for making a dream come true.</p>
+
+<p>Melinda Morrison</p>
+
+<p>more &gt;&gt;</p>
+
+    <img class="tribute"
+    src="Images/Images/Cat2Sm.jpg"
+    alt="Cat">
+
+    <p>Spending time with pets can bring happiness
+    and comfort. Rent A Pet offers an opportunity
+    to enjoy the company of animals.</p>
+
+    <p>more &gt;&gt;</p>
+
+</article>
+</section>
+
+<footer>
+
+    <p><a href="mailto:11088902@uvu.edu">Webmaster</a></p>
+
+    <p>This web site has been created solely for educational purposes.</p>
+
+</footer>
+
+</body>
+</html>
